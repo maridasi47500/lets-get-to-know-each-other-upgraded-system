@@ -1,5 +1,5 @@
 # Félicitations !
-
+- bienvenue dans ce "Book club". Poste ce que tu veux à propos d'un langage informatique/l'informatique et une voix que tu choisis, avec un effet, pour changer la voix avec un generateur de voix et un changeur de voix
 Après avoir rempli toutes les conditions du programme ci-dessus et acquis au moins une spécialisation, vous avez déjà assimilé l'intégralité du contenu équivalent à une licence en informatique. Bravo !
 
 Et maintenant ? Les possibilités sont infinies et interconnectées :
