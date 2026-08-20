@@ -1,6 +1,6 @@
 # Félicitations !
-- bienvenue dans ce "Book club". Poste ce que tu veux à propos d'un langage informatique/l'informatique et une voix que tu choisis, avec un effet, pour changer la voix avec un generateur de voix et un changeur de voix
-Après avoir rempli toutes les conditions du programme ci-dessus et acquis au moins une spécialisation, vous avez déjà assimilé l'intégralité du contenu équivalent à une licence en informatique. Bravo !
+- bienvenue dans ce "Book club". Poste ce que tu veux à propos d'un langage de programmation et une voix que tu choisis, avec un effet, pour changer la voix avec un generateur de voix et un changeur de voix.
+. Bravo !
 
 Et maintenant ? Les possibilités sont infinies et interconnectées :
 
@@ -23,5 +23,5 @@ Et maintenant ? Les possibilités sont infinies et interconnectées :
 - Apprenez-en davantage sur la sécurité de la mémoire et des threads sans ramasse-miettes !
 
 - Apprenez-en davantage sur la sécurité de la mémoire et des threads sans ramasse-miettes ! <p align="center">
-<img src="https://github.com/Universidade-Livre/imagens/blob/main/mascote/mascote_ubl_cut.png" />
+<img src="mascote_ubl_cut.png" />
 </p>
