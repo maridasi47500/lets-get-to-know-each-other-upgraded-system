@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block montitre %}
+debut de mes mots: bienvenue
+{% endblock %}
+{% block content %}
+<h1># lets-get-to-know-each-other-upgraded-system</h1>
+{% for x in users | reverse %}
+ <li>{{ x["first_name"]  }}</li>
+
+{% endfor %} 
+fin de mes mots : ajoute des livres, créer une rencontre technologique avec un langage de programmation, et nhesite pas a changer ta voix en mode bizarre
+{% endblock %}
+{% block liens %}
+<a href="/">welcome</a>
+{% endblock %}
+<a href="/add_one_developpeur_specialite"> add one developpeur_specialite</a><a href="/add_one_programminglanguage"> add one programminglanguage</a><a href="/add_one_rencontre_technologique"> add one rencontre_technologique</a><a href="/add_one_rencontre_participants"> add one rencontre_participants</a><a href="/add_one_book"> add one book</a><a href="/add_one_job"> add one job</a><a href="/add_one_userapplyjob"> add one userapplyjob</a><a href="/add_one_user"> add one user</a><a href="/add_one_country"> add one country</a><a href="/add_one_voicechanger"> add one voicechanger</a><a href="/add_one_bookhascomment"> add one bookhascomment</a>

@@ -23,5 +23,5 @@ Et maintenant ? Les possibilités sont infinies et interconnectées :
 - Apprenez-en davantage sur la sécurité de la mémoire et des threads sans ramasse-miettes !
 
 - Apprenez-en davantage sur la sécurité de la mémoire et des threads sans ramasse-miettes ! <p align="center">
-<img src="mascote_ubl_cut.png" />
+<img src="ma_mascote_ubl_cut.png" />
 </p>
